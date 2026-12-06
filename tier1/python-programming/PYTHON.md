@@ -10,7 +10,7 @@ Tier 1. Статус: **пройдено**.
 
 Промпт викладацького режиму (навчання Python з нуля, покроково за програмою
 курсу), який використовувався під час проходження:
-[`prompts/python-tutor.md`](../../prompts/python-tutor.md).
+[`archive/python-tutor.md`](../../archive/python-tutor.md).
 
 ## Зроблено (у `homework/`)
 

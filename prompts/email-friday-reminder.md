@@ -1,38 +1,21 @@
 ---
 tier: prompts
 type: prompt
-status: in-progress
-date: 2026-09-14
+status: paused
+date: 2026-12-06
 ---
 
-# Лист 2: п'ятниця, нагадування оновити статуси
+# Email 2: Friday Status Reminder
 
-Хмарна рутина, надсилається щоп'ятниці о 18:00 Києва. Спільні правила
-(звідки читати дані, оформлення посилань, типографіка, правила тексту)
-винесені в [email-common.md](email-common.md), тут тільки те, що
-специфічне для цього листа. Виділено 14.09.2026 з єдиного файлу
-`weekly-study-email.md`.
+Cloud routine sent Fridays (`18:00` Kyiv summer / `17:00` winter). Follow link, typography, and pause rules in [email-common.md](email-common.md).
 
-## Зміст
+## Content (Russian Output, No `U+2014`/`U+2013`)
 
-Короткий. Перерахувати ті самі активні пункти, що були в понеділковому
-листі ([email-weekly.md](email-weekly.md)), і по кожному запитати, що
-зроблено. Нагадати два способи відповісти:
+- If `to-learn/backlog.md` tracks are `paused`, ask only for a quick status check on the active Neoversity course (`STATE.md` / `NOW.md`) and remind to run `git push` after local updates.
+- When `to-learn/` tracks are active, list the same active items from Monday's [email-weekly.md](email-weekly.md) and remind of the two update paths:
+  1. Tell Claude Code in `Project Neoversity` which lessons finished (`git commit` + `git push`).
+  2. Tick checkboxes manually in Obsidian, then run `git push` (routines read GitHub `master`, not local disk).
 
-1. Через Claude Code в проєкті `Project Neoversity`: сказати «оновив
-   модуль N, заняття 1 і 2 зробив, третє ні, причина така-то».
-   Claude Code проставить галочки, поміняє `status`, запише рядок у
-   «Журнал» і закомітить
-2. Руками в Obsidian, відкривши файл кліком по назві заняття, потім
-   `git push`
+## Related
 
-Обов'язково нагадати про `git push`: без нього наступний лист покаже
-старі дані, бо рутина читає GitHub, не локальний диск.
-
-Посилання і типографіка ті самі, що в листі 1: [email-common.md](email-common.md).
-
-## Пов'язано
-
-[← до README промптів](README.md) · [email-common.md](email-common.md) ·
-[email-weekly.md](email-weekly.md) ·
-[email-monthly-overview.md](email-monthly-overview.md)
+[← Prompts README](README.md) · [email-common.md](email-common.md) · [email-weekly.md](email-weekly.md) · [email-monthly-overview.md](email-monthly-overview.md)

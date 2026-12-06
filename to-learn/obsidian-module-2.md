@@ -1,7 +1,7 @@
 ---
 tier: to-learn
 type: study-module
-status: planned
+status: done
 track: obsidian
 module: 2
 queue: 2

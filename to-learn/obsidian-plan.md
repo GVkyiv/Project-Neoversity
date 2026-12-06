@@ -13,7 +13,7 @@ date: 2026-09-06
 модулям) сделано больше, чем планировалось на все четыре недели, и
 задача оказалась другой, не «изучить Obsidian», а «построить
 навигационный слой поверх тринадцати проектов». Итог гриллинга и
-архитектура: [Dashboard/README.md](../../Dashboard/README.md) (приватный
+архитектура: [Dashboard/README.md](../../../Dashboard/README.md) (приватный
 репозиторий, не в этом vault по git, но в одном vault по Obsidian).
 
 ## Приоритет: Neoversity выше этого плана
@@ -165,7 +165,7 @@ governance-узел AI Auditor) добавлены frontmatter-поля `state` 
 `updated`, а не в ДД.ММ.ГГГГ — иначе Bases сортирует его как текст, не
 как дату, проверено и поймано на первом же прогоне.
 
-База: [Dashboard/bases/projects-overview.base](../../Dashboard/bases/projects-overview.base),
+База: [Dashboard/bases/projects-overview.base](../../../Dashboard/bases/projects-overview.base),
 два представления: «Усі проєкти» (все 14, сортировка по стану и
 названию) и «Активні» (фильтр `state == "active"`, сортировка по
 ближайшему дедлайну). Проверено вживую: 14/14 и 7/7 строк, сортировка

@@ -1,34 +1,19 @@
 ---
 tier: prompts
 type: prompt
-status: in-progress
-date: 2026-09-14
+status: paused
+date: 2026-12-06
 ---
 
-# Лист 3: перше число місяця, повний огляд
+# Email 3: Monthly Full Overview
 
-Хмарна рутина, надсилається першого числа місяця о 10:00 Києва,
-**додатково** до понеділкового листа ([email-weekly.md](email-weekly.md)),
-не замість нього. Спільні правила (звідки читати дані, оформлення
-посилань, типографіка, правила тексту) винесені в
-[email-common.md](email-common.md), тут тільки те, що специфічне для
-цього листа. Виділено 14.09.2026 з єдиного файлу `weekly-study-email.md`.
+Cloud routine sent on the 1st of each month (`10:00` Kyiv summer / `09:00` winter), in addition to Monday's [email-weekly.md](email-weekly.md). Follow [email-common.md](email-common.md).
 
-## Зміст
+## Content (Russian Output, No `U+2014`/`U+2013`)
 
-Показати все з `to-learn/backlog.md`: і «Активно зараз», і «В черзі»,
-зі статусами. Плюс окремим рядком нагадування з датами, якщо вони є
-(наприклад, Hermes Agent, повернутись 03.11.2026).
+- Summarize all items in [to-learn/backlog.md](../to-learn/backlog.md) (paused tracks + queued items) with current statuses so deferred topics are not forgotten, plus active Neoversity deadline summary (`CALENDAR.md`).
+- Keep `17px` HTML container typography; attach links directly to titles with no raw GitHub URLs.
 
-Мета цього листа: не загубити теми, відкладені на потім. Мета
-тижневого листа: не вантажити зайвим. Не змішувати їх.
+## Related
 
-Типографіка та сама: базовий шрифт 17px. Посилання вішаються на назви
-тем і планів, окремих рядків-посилань і GitHub-адрес немає.
-
-## Пов'язано
-
-[← до README промптів](README.md) · [email-common.md](email-common.md) ·
-[email-weekly.md](email-weekly.md) ·
-[email-friday-reminder.md](email-friday-reminder.md) ·
-[to-learn/backlog.md](../to-learn/backlog.md)
+[← Prompts README](README.md) · [email-common.md](email-common.md) · [email-weekly.md](email-weekly.md) · [email-friday-reminder.md](email-friday-reminder.md) · [to-learn/backlog.md](../to-learn/backlog.md)

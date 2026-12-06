@@ -1,113 +1,35 @@
 ---
 tier: prompts
 type: prompt
-status: in-progress
-date: 2026-09-14
+status: paused
+date: 2026-12-06
 ---
 
-# Спільне для листів-нагадувань по навчанню
+# Study Email Routines: Shared Rules
 
-Правила, однакові для всіх листів з родини «навчання»: [email-weekly.md](email-weekly.md)
-(понеділок), [email-friday-reminder.md](email-friday-reminder.md) (п'ятниця),
-[email-monthly-overview.md](email-monthly-overview.md) (1 число місяця).
-Кожен лист це окрема хмарна рутина зі своїм розкладом, цей файл вони
-підключають як спільну базу, щоб правила форматування не розходились
-між ними.
+Shared specification for the 3 cloud study-email routines: [email-weekly.md](email-weekly.md) (Monday), [email-friday-reminder.md](email-friday-reminder.md) (Friday), and [email-monthly-overview.md](email-monthly-overview.md) (1st of month).
 
-Виділено 14.09.2026 з одного файлу `weekly-study-email.md`: три листи
-розрослись в одну інструкцію, стало важко правити один лист, не
-чіпаючи інші. Тепер кожен лист це окрема сутність зі своїм файлом.
+## Data Source & Schedule
 
-## Звідки рутина читає дані
+- Routines read **GitHub** (`GVkyiv/Project-Neoversity`, branch `master`), not local disk. Unpushed local changes cause stale emails.
+- Cloud routines live at `https://claude.ai/code/routines` (UTC cron, no winter DST adjustment per user decision `25.09.2026`: Monday `09:00` Kyiv winter / `10:00` summer, Friday `17:00` / `18:00`).
+- **Paused state (`06.12.2026`):** all `to-learn/` tracks (`OpenRouter`, `Anthropic Academy`, `Obsidian + Dashboard`, `Hermes Agent`) are paused in [to-learn/backlog.md](../to-learn/backlog.md). While paused, emails must show Neoversity course status only and note `"Треки самообразования (to-learn) на паузе"` without inventing lesson schedules.
 
-Рутина читає файли з **GitHub** (`GVkyiv/Project-Neoversity`, гілка
-`master`), а не з локального диска. Якщо статус оновлено локально і не
-запушено, лист покаже старі дані. Це джерело помилки, яка вже траплялась:
-наприклад, статус модуля позначено `done` локально, лист все одно
-показує його незакритим, бо коміт не потрапив у `master`.
+## Link Formatting
 
-Усі три листи це хмарні рутини, керуються через скіл `schedule` або на
-сторінці https://claude.ai/code/routines. Час у cron задається в UTC,
-тому 10:00 Києва влітку це `0 7`.
-Узимку (з 25.10.2026, Київ UTC+2) ті самі cron дають на годину раніше:
-понеділковий лист о 09:00, пʼятничний о 17:00. Так і лишено, рішення
-користувача від 25.09.2026; cron під зимовий час не переводиться.
+- **No wrapper words** (`Открыть`, `Дивитись`, `Пройти курс`, `Посилання`) and no GitHub URLs in email body. Attach `<a href="...">` directly to the item title.
+- **Module file URL (`vault = AI Project`):**
+  `obsidian://open?vault=AI%20Project&file=Study%2FProject%20Neoversity%2Fto-learn%2F<filename-without-ext>`
+- **Lesson heading anchor:** append `%23` + Python `urllib.parse.quote("Заняття N. Назва", safe="")` (without `#`). Fall back to file URL without anchor if encoding fails; never send a broken link.
+- **Anthropic Academy URL:** copy exact URL from `to-learn/backlog.md` table (slugs are non-obvious).
 
-## Як оформляти посилання
+## Email Typography & Text Rules
 
-**Відсутність слів-обгорток.** Слів «Відкрити», «Дивитись», «Пройти
-курс», «Посилання» не має бути, як і самих посилань на GitHub.
-Посилання вішається прямо на назву того, що відкривають, через
-`<a href>`.
+- Wrap `htmlBody` in `<div style="font-size:17px; line-height:1.5; font-family:-apple-system,Segoe UI,Roboto,sans-serif;">...</div>` (section headings `21-22px`, track headings `19px`, underlined links). Populate plain `body` with full URLs in parentheses.
+- **Email output language:** Russian.
+- **No em-dashes or en-dashes (`U+2014`, `U+2013`):** use `-`, `,`, or `:`.
+- Never invent facts absent from repo files; source of truth for module status is frontmatter `status` in `to-learn/*-module-*.md`.
 
-Що стає посиланням:
+## Related
 
-| Текст у листі | Куди веде |
-|---|---|
-| Назва модуля («Obsidian, модуль 1: база і гігієна vault») | файл модуля в Obsidian |
-| Кожна назва заняття («Заняття 1. Налаштування vault...») | той самий файл, з переходом до заголовка цього заняття |
-| Назва курсу Anthropic Academy | сторінка курсу, адреса з таблиці `backlog.md` як є |
-
-**Як зібрати посилання на файл модуля.** Vault: `AI Project` (корінь
-піднятий на два рівні вище, репозиторій лежить всередині як
-`Study/Project Neoversity`):
-
-```
-obsidian://open?vault=AI%20Project&file=Study%2FProject%20Neoversity%2Fto-learn%2F<ім'я-файлу-без-розширення>
-```
-
-Готові посилання цього вигляду вже лежать у `obsidian-plan.md` і
-`openrouter-plan.md`, копіювати звідти дослівно.
-
-**Як зібрати посилання на конкретне заняття.** До тієї самої посилки
-дописати `%23` і URL-кодований заголовок заняття з тіла файлу модуля
-(у файлі це рядок вигляду `## Заняття 1. Назва`, брати її цілком без
-решіток). Кодувати через python, не вручну:
-
-```python
-import urllib.parse
-anchor = urllib.parse.quote("Заняття 1. Назва", safe="")
-```
-
-Результат приклеюється до посилання на файл:
-`obsidian://open?vault=AI%20Project&file=Study%2FProject%20Neoversity%2Fto-learn%2F<файл>%23<anchor>`
-
-Якщо заголовок закодувати не вдалось, ставити звичайне посилання на
-файл модуля без якоря. Биту посилку не відправляти ніколи.
-
-## Типографіка листа
-
-`htmlBody` цілком обгорнути в контейнер з базовим розміром шрифту
-**17px** і `line-height: 1.5`. Це приблизно на 20% крупніше того, що
-поштовий клієнт ставить за замовчуванням: лист читається з телефону.
-Заголовки блоків 21-22px, назви треків 19px. Посилання підкреслені,
-щоб було видно, що це посилання.
-
-Приклад каркасу:
-
-```html
-<div style="font-size:17px; line-height:1.5; font-family:-apple-system,Segoe UI,Roboto,sans-serif;">
-  ...
-</div>
-```
-
-У полі `body` (простий текст) розмір шрифту задати не можна, туди йде
-той самий текст без розмітки, а посилання виписуються повними
-адресами в дужках після назви.
-
-## Правила тексту
-
-- Мова листа російська
-- Тире не використовувати, замість нього дефіс, кома або двокрапка
-  (загальне правило репозиторію з `AGENTS.md`)
-- Нічого не вигадувати: чого немає у файлах, того немає в листі
-- Джерело правди по статусу модуля це `status` у frontmatter файла
-  модуля, статуси в `backlog.md` не дублюються і не перевіряються
-  повторно
-
-## Пов'язано
-
-[← до README промптів](README.md) · [email-weekly.md](email-weekly.md) ·
-[email-friday-reminder.md](email-friday-reminder.md) ·
-[email-monthly-overview.md](email-monthly-overview.md) ·
-[to-learn/backlog.md](../to-learn/backlog.md)
+[← Prompts README](README.md) · [email-weekly.md](email-weekly.md) · [email-friday-reminder.md](email-friday-reminder.md) · [email-monthly-overview.md](email-monthly-overview.md) · [to-learn/backlog.md](../to-learn/backlog.md)

@@ -27,7 +27,7 @@ Tier 2. Курс розпочато (перша відмітка 22.08.2026).
 
 Раніше в цій папці лежали hw02/hw06/hw08 і промпт для наукової статті — це
 було помилкою, весь цей контент насправді належить курсу
-[AI Fundamentals](../ai-fundamentals/README.md) (тема 2, 6, 8 за таблицею
+[AI Fundamentals](../ai-fundamentals/AI_FUNDAMENTALS.md) (тема 2, 6, 8 за таблицею
 `PROGRAM.md`). Перенесено туди 30.07.2026. Не плутати ці два курси знову:
 вони різні за номером у програмі і за змістом (AI Fundamentals — основи
 LLM/LangChain/LangGraph, Generative and Agentic AI — генеративні моделі й

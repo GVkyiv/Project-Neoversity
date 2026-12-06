@@ -55,4 +55,4 @@ date: 2026-08-28
 
 ## Пов'язано
 
-[← до курсу](../../README.md) · [STATE.md](../../../../STATE.md)
+[← до курсу](../../GENERATIVE_AGENTIC_AI.md) · [STATE.md](../../../../STATE.md)
