@@ -9,9 +9,9 @@ date: 2026-12-06
 
 Extension to [homework-reviewer.md](homework-reviewer.md). Auto-triggered whenever a homework contains **any** numbers, calculations, tables with metrics/money/percentages, budgets, TCO/ROI models, or slides with quantitative claims.
 
-## Hard Execution Rule: Calculator Only (No Mental Math)
+## Hard Execution Rule: Shared Calculator Only (No Mental Math)
 
-- **Mandatory tool use:** run Python (`py -3 -c "..."`) for **every** sum, product, percentage split, ROI/TCO, payback calculation, and cross-document delta. Never rely on mental arithmetic.
+- **Mandatory tool use:** run the shared exact-`Decimal` calculator (`py -3 "C:\Users\genad\.gemini\config\skills\calc\scripts\calc.py"` or `D:\Documents\Google Drive\AI Project\AI Auditor\skills\calc\scripts\calc.py`: `sum`, `eval`, `split`, `reconcile`, `batch`) for **every** sum, product, percentage split, ROI/TCO, payback calculation, and cross-document delta. Never rely on mental arithmetic.
 - **Anti-Sycophancy rule:** claiming `"numbers match / no discrepancies"` without a Reconciliation Matrix and printed calculator equations invalidates the review.
 - **Strict delta rule:** any `Delta != 0` between detailed tables, prose/executive summary, and slides is automatically logged as a `P0` Data Desynchronization blocker (`score <= 60`).
 

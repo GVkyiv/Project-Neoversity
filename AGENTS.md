@@ -33,7 +33,7 @@ AI-agent instructions for `Project Neoversity` (MSc AI Product Management + loca
 
 Before finalizing **any** homework or instructor deliverable, run an independent review pass using `prompts/homework-reviewer.md`:
 1. `prompts/homework-reviewer.md` runs on every homework (requirements, rubric, anti-AI-fluff, Ukrainian terminology, zero ERC leaks, defense questions).
-2. **Automatic math escalation:** if the homework contains **any** numbers, calculations, tables with metrics/money/percentages, budgets, or slides with quantitative claims, automatically load `prompts/homework-forensic-math.md` and execute **all** arithmetic sums, products, ratios, TCO/ROI checks, and reconciliation deltas via Python/calculator (`py -3 -c ...`), never mental math.
+2. **Automatic math escalation:** if the homework contains **any** numbers, calculations, tables with metrics/money/percentages, budgets, or slides with quantitative claims, automatically load `prompts/homework-forensic-math.md` and execute **all** arithmetic sums, products, ratios, TCO/ROI checks, and reconciliation deltas via the shared `calc` skill (`~/.gemini/config/skills/calc/scripts/calc.py` or `D:\Documents\Google Drive\AI Project\AI Auditor\skills\calc\scripts\calc.py`), never mental math.
 3. Fix all `P0`/`P1` findings before final output.
 
 ## Checkboxes Convention
