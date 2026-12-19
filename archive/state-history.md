@@ -117,6 +117,19 @@
   `erc-work/context.md`).
 
 
+## Що вже зроблено (Tier 2, Interaction Design and Design Thinking for UX/UI)
+
+Курс тривав `21.11.2026` - `27.12.2026`, повністю закритий `19.12.2026`.
+
+- **Опрацьовано:** Теми 1-8, 10 (Double Diamond, JTBD/персони, IA/User Flow, CJM, Figma для PM, дизайн-системи, візуалізація даних, UX-мікрокопі та AI-стратегія, Design Critique та 10 евристик Нільсена) + додаткове читання NN/g. Тема 9 (AI-інструменти в дизайні) у папці лекцій відсутня, її 4 ризики опрацьовано через вступ Теми 10 і ДЗ №5.
+- **Наскрізний проєкт:** **ServiceFlow.ai** (Enterprise Support & ServiceDesk Copilot):
+  - **ДЗ №1:** 2 персони + критичний аудит + DOCX (`tier2/interaction-design-thinking-uxui/homework/Воленбовський_DesignAI_ДЗ №1.md`).
+  - **ДЗ №2:** 6-шарова CJM для персони Олексій + дошка [FigJam](https://www.figma.com/board/GpmmepuI32tjfIUaFqjrdy) + 3 X-Y-Z гіпотези (`Воленбовський_DesignAI_ДЗ №2.md`).
+  - **ДЗ №3:** Feature brief для Гіпотези 3 + живий аудит копії Simple Design System у Figma (`Воленбовський_DesignAI_ДЗ №3.md`, `.docx` з `uk-UA`), доопрацьовано через `homework-reviewer` і `humanizer`.
+  - **ДЗ №4:** UX-мікрокопі для сповіщення про затримку оновлення > 10 хв (Випадок 3 з ДЗ №3): ручний варіант, дослівний `CARE`-промпт і сирий AI-варіант, аудит і `AI + правки`, порівняння та обґрунтування (`Воленбовський_DesignAI_ДЗ №4.md`, `.docx` з `uk-UA`), перевірено через `homework-reviewer` і `humanizer`.
+  - **ДЗ №5 (фінальне):** прототип картки тікета `#SF-4821` у Google Stitch (`UXUI2 - HW5`, v1 -> v2 за 6 правками) і звіт для стейкхолдерів (`Воленбовський_DesignAI_ДЗ №5.md`, `.docx` з `uk-UA`, `.png`), перевірено через `homework-reviewer`, `calc.py` та `humanizer`, здано `19.12.2026`.
+
+
 ## Пов'язано
 
 [← до STATE.md](../STATE.md)

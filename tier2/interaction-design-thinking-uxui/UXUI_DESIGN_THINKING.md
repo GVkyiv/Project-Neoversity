@@ -2,9 +2,10 @@
 title: "Дизайн взаємодії та дизайн-мислення для UX/UI"
 tier: 2
 discipline: "interaction-design-thinking-uxui"
-status: "in-progress"
+status: "completed"
 start_date: "2026-11-21"
 end_date: "2026-12-27"
+completed_date: "2026-12-19"
 ---
 
 # Дизайн взаємодії та дизайн-мислення для UX/UI (Tier 2)

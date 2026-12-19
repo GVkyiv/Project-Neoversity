@@ -1,22 +1,15 @@
 # STATE: поточний стан навчання
 
-_Останнє оновлення: 12.12.2026. Оновлюється після завершення ДЗ або зміни курсу._
+_Останнє оновлення: 19.12.2026. Оновлюється після завершення ДЗ або зміни курсу._
 
 ## Профіль (контекст для ІІ)
 
 Геннадій Воленбовський, 46 років, Київ. Product/Project Manager в IT-департаменті **ERC** (erc.ua), веде розробку внутрішньої ERP-системи. Економічна освіта: технічні концепції спершу пояснювати через побутові аналогії, потім переходити до коду. Навчання: **MSc in Computer Science (AI Product Management)**, Neoversity / Woolf University.
 
-## Поточний курс (Tier 2): Interaction Design and Design Thinking for UX/UI
+## Поточний статус (Tier 2): між курсами (канікули до `12.01.2027`)
 
-- **Період:** `21.11.2026` - `27.12.2026`.
-- **Повні вимоги та карта 5 наскрізних ДЗ:** [UXUI_DESIGN_THINKING.md](tier2/interaction-design-thinking-uxui/UXUI_DESIGN_THINKING.md).
-- **Опрацьовано:** Теми 1-8 (Double Diamond, JTBD/персони, IA/User Flow, CJM, Figma для PM, дизайн-системи, візуалізація даних, UX-мікрокопі та AI-стратегія) + додаткове читання NN/g.
-- **Наскрізний проєкт:** **ServiceFlow.ai** (Enterprise Support & ServiceDesk Copilot):
-  - **ДЗ №1:** 2 персони + критичний аудит + DOCX (`tier2/interaction-design-thinking-uxui/homework/Воленбовський_DesignAI_ДЗ №1.md`).
-  - **ДЗ №2:** 6-шарова CJM для персони Олексій + дошка [FigJam](https://www.figma.com/board/GpmmepuI32tjfIUaFqjrdy) + 3 X-Y-Z гіпотези (`Воленбовський_DesignAI_ДЗ №2.md`).
-  - **ДЗ №3:** Feature brief для Гіпотези 3 + живий аудит копії Simple Design System у Figma (`Воленбовський_DesignAI_ДЗ №3.md`, `.docx` з `uk-UA`), доопрацьовано через `homework-reviewer` і `humanizer`, очікує перевірки та здачі в LMS.
-  - **ДЗ №4:** UX-мікрокопі для сповіщення про затримку оновлення > 10 хв (Випадок 3 з ДЗ №3): ручний варіант, дослівний `CARE`-промпт і сирий AI-варіант, аудит і `AI + правки`, порівняння та обґрунтування (`Воленбовський_DesignAI_ДЗ №4.md`, `.docx` з `uk-UA`), перевірено через `homework-reviewer` і `humanizer`.
-- **Наступні в курсі:** Теми 9-10, ДЗ №5 (фінальний прототип і звіт).
+- **Щойно завершено (`19.12.2026`):** *Interaction Design and Design Thinking for UX/UI* (період `21.11.2026` - `27.12.2026`). Опрацьовано теми 1-8, 10 (плюс 4 ризики теми 9), усі 5 наскрізних ДЗ по проєкту **ServiceFlow.ai** здано (включно з фінальним ДЗ №5: прототип картки тікета `#SF-4821` у Google Stitch, `.docx`, `.png`). Деталі: [UXUI_DESIGN_THINKING.md](tier2/interaction-design-thinking-uxui/UXUI_DESIGN_THINKING.md).
+- **Наступний курс:** *UX Research & Usability Testing* (старт `12.01.2027`, завершення `21.02.2027`).
 
 ## Завершені дисципліни
 
@@ -28,6 +21,7 @@ _Останнє оновлення: 12.12.2026. Оновлюється післ�
 | Tier 2 | AI Fundamentals | Завершено, захищено `17.08.2026` (Capstone **StudyMate** у `../StudyMate`, ДЗ2-ДЗ11, рецензія CHI EA '24) | [AI_FUNDAMENTALS.md](tier2/ai-fundamentals/AI_FUNDAMENTALS.md), [CAPSTONE_STUDYMATE.md](capstone-studymate/CAPSTONE_STUDYMATE.md) |
 | Tier 2 | Generative and Agentic AI | Завершено (`HW2` DeepSeek, `HW3` Mixtral, `HW4` JSON evals, `HW9` LangGraph support agent) | [GENERATIVE_AGENTIC_AI.md](tier2/generative-agentic-ai/GENERATIVE_AGENTIC_AI.md) |
 | Tier 2 | MLOps CI/CD | Завершено (`HW2..HW5`, фінальне `ДЗ10 TrainingPipeline` здано) | [MLOPS.md](tier2/mlops-cicd/MLOPS.md) |
+| Tier 2 | Interaction Design and Design Thinking for UX/UI | Завершено, ДЗ №5 здано `19.12.2026` (наскрізний проєкт **ServiceFlow.ai**, ДЗ №1-№5, Figma/FigJam/Google Stitch) | [UXUI_DESIGN_THINKING.md](tier2/interaction-design-thinking-uxui/UXUI_DESIGN_THINKING.md) |
 
 Детальний архів виконаних робіт Tier 1 і раннього Tier 2: [archive/state-history.md](archive/state-history.md).
 

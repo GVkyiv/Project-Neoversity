@@ -1,9 +1,9 @@
 ---
 area: study
 project: Project Neoversity
-updated: 2026-12-12
+updated: 2026-12-19
 state: active
-deadline: "2026-12-27"
+deadline: "2027-01-12"
 ---
 
 # NOW: Project Neoversity
@@ -15,12 +15,12 @@ deadline: "2026-12-27"
 ## Курс Neoversity
 
 - Стан: active
-- Дедлайн: 27.12.2026, завершення курсу Interaction Design and Design Thinking for UX/UI
-- Оновлено: 2026-12-12
+- Дедлайн: 12.01.2027, старт курсу UX Research Methods and Usability Testing
+- Оновлено: 2026-12-19
 
-Зараз: опрацьовано тему 8 (UX-мікрокопі та AI-стратегія, `topic08_ux-microcopy-i-ai-strategiia.md`) і підготовлено ДЗ №4 (три варіанти мікрокопі для затримки оновлення > 10 хв у ServiceFlow.ai, CARE-промпт, редактура й обґрунтування) у `.md` та `.docx` (`uk-UA`).
-Наступний крок: завантажити `Воленбовський_DesignAI_ДЗ №4.docx` у Google Drive / Docs із відкритим доступом для перегляду та здати в LMS, далі переходити до теми 9 і фінального ДЗ №5.
-Чекаю: перевірка `Воленбовський_DesignAI_ДЗ №4.docx` користувачем та завантаження на платформу.
+Зараз: курс *Interaction Design and Design Thinking for UX/UI* повністю закрито (`19.12.2026`), фінальне ДЗ №5 (`ServiceFlow.ai`) здано в LMS; зараз новорічні канікули.
+Наступний крок: старт наступного курсу *UX Research Methods and Usability Testing* `12.01.2027` (за бажання на канікулах можна повернутися до паузи в `to-learn/`).
+Чекаю: нічого (до старту курсу `12.01.2027`).
 
 ## Obsidian / Dashboard
 

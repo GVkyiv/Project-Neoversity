@@ -4,7 +4,7 @@ tier: 2
 discipline: "interaction-design-thinking-uxui"
 topic: 6
 type: "homework"
-status: "in-progress"
+status: "completed"
 date: "2026-12-05"
 student: "Геннадій Воленбовський"
 file_name: "Воленбовський_DesignAI_ДЗ №3"
