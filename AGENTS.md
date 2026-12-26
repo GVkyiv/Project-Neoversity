@@ -52,3 +52,9 @@ For yes/no open questions in markdown: `[x]` means confirmed **Yes**; unchecked 
 - Update the relevant block in `NOW.md` (3-line `Зараз / Наступний крок / Чекаю` format; source of truth for course details remains `STATE.md`) only at the end of a session that actually progressed that track.
 - After editing markdown, prompts, or instructions: run `py -3 scripts/verify_repo.py` (checks broken links, em/en-dashes, `AGENTS.md` size limits, `to-learn/` frontmatter, and skill parity). Verify code homeworks by running them manually.
 - After editing `AGENTS.md`, `CLAUDE.md`, or `.claude/agents/fact-checker.md`, re-run `agent-checks.md` in fresh sessions.
+
+## GitHub & Cloud Sync
+
+- At the start of a new day/session, check whether `origin` is ahead (`git ls-remote origin HEAD` or `git fetch`). If remote has new commits, offer `git pull` before editing.
+- In cloud sessions or after completing changes, always offer to commit and `git push` (or merge the branch/PR into the default branch) so local and cloud copies do not diverge.
+- Never run `git push`, force-push, or change repository visibility without explicit user confirmation.
